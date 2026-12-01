@@ -1,1 +1,5 @@
-# screen-assist
+# Velda
+
+Velda — Tarık Tunç tarafından geliştirilmiştir.
+
+Lisans: [MIT](LICENSE)
